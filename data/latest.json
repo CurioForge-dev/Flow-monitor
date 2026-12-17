@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:33:18+00:00",
+  "generated_at": "2026-12-17T04:38:31+00:00",
   "source": "Sentinel-2 L2A via Element84 Earth Search (free, public)",
   "note": "Cloud percent is for the whole satellite tile. Scene finder only; no tank fill estimate.",
   "sites": [
@@ -42,19 +42,19 @@
     {
       "name": "Yanbu (Saudi, Red Sea)",
       "latest": {
-        "scene_id": "S2B_37QCG_20261209_0_L2A",
-        "date": "2026-12-09T08:13:28.939000Z",
-        "cloud_percent": 57.393199,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2B_37QCG_20261209_0_L2A/preview.jpg"
+        "scene_id": "S2C_37QCG_20261214_0_L2A",
+        "date": "2026-12-14T08:13:25.923000Z",
+        "cloud_percent": 4.091081,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2C_37QCG_20261214_0_L2A/preview.jpg"
       },
       "latest_clear": {
-        "scene_id": "S2B_37QDG_20261209_0_L2A",
-        "date": "2026-12-09T08:13:25.462000Z",
-        "cloud_percent": 21.021517,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/DG/2026/12/S2B_37QDG_20261209_0_L2A/preview.jpg"
+        "scene_id": "S2C_37QCG_20261214_0_L2A",
+        "date": "2026-12-14T08:13:25.923000Z",
+        "cloud_percent": 4.091081,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2C_37QCG_20261214_0_L2A/preview.jpg"
       },
-      "status": "cloudy",
-      "next_pass_expected": "2026-12-14",
+      "status": "usable",
+      "next_pass_expected": "2026-12-19",
       "mapped_storage_tanks": "check failed"
     },
     {
@@ -78,19 +78,19 @@
     {
       "name": "Strait of Hormuz",
       "latest": {
-        "scene_id": "S2C_40RCP_20261213_0_L2A",
-        "date": "2026-12-13T07:02:26.040000Z",
-        "cloud_percent": 0.026234,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2C_40RCP_20261213_0_L2A/preview.jpg"
+        "scene_id": "S2B_40REP_20261215_0_L2A",
+        "date": "2026-12-15T06:52:25.784000Z",
+        "cloud_percent": 4.176875,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/EP/2026/12/S2B_40REP_20261215_0_L2A/preview.jpg"
       },
       "latest_clear": {
-        "scene_id": "S2C_40RCP_20261213_0_L2A",
-        "date": "2026-12-13T07:02:26.040000Z",
-        "cloud_percent": 0.026234,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2C_40RCP_20261213_0_L2A/preview.jpg"
+        "scene_id": "S2B_40REP_20261215_0_L2A",
+        "date": "2026-12-15T06:52:25.784000Z",
+        "cloud_percent": 4.176875,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/EP/2026/12/S2B_40REP_20261215_0_L2A/preview.jpg"
       },
       "status": "usable",
-      "next_pass_expected": "2026-12-18",
+      "next_pass_expected": "2026-12-20",
       "mapped_storage_tanks": "check failed"
     }
   ]
