@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-25T04:47:45+00:00",
+  "generated_at": "2026-12-27T04:42:02+00:00",
   "source": "Sentinel-2 L2A via Element84 Earth Search (free, public)",
   "note": "Cloud percent is for the whole satellite tile. Scene finder only; no tank fill estimate.",
   "sites": [
     {
       "name": "Fujairah oil storage (UAE)",
       "latest": {
-        "scene_id": "S2C_40RDN_20261223_0_L2A",
-        "date": "2026-12-23T07:02:38.594000Z",
-        "cloud_percent": 0.380971,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/DN/2026/12/S2C_40RDN_20261223_0_L2A/preview.jpg"
+        "scene_id": "S2A_40RDN_20261225_1_L2A",
+        "date": "2026-12-25T07:02:36.128000Z",
+        "cloud_percent": 18.664719,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/DN/2026/12/S2A_40RDN_20261225_1_L2A/preview.jpg"
       },
       "latest_clear": {
-        "scene_id": "S2C_40RDN_20261223_0_L2A",
-        "date": "2026-12-23T07:02:38.594000Z",
-        "cloud_percent": 0.380971,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/DN/2026/12/S2C_40RDN_20261223_0_L2A/preview.jpg"
+        "scene_id": "S2A_40RDN_20261225_1_L2A",
+        "date": "2026-12-25T07:02:36.128000Z",
+        "cloud_percent": 18.664719,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/DN/2026/12/S2A_40RDN_20261225_1_L2A/preview.jpg"
       },
       "status": "usable",
-      "next_pass_expected": "2026-12-28",
+      "next_pass_expected": "2026-12-30",
       "mapped_storage_tanks": "check failed"
     },
     {
@@ -42,10 +42,10 @@
     {
       "name": "Yanbu (Saudi, Red Sea)",
       "latest": {
-        "scene_id": "S2B_37QCG_20261219_0_L2A",
-        "date": "2026-12-19T08:13:27.275000Z",
-        "cloud_percent": 0.108539,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2B_37QCG_20261219_0_L2A/preview.jpg"
+        "scene_id": "S2C_37QCG_20261224_0_L2A",
+        "date": "2026-12-24T08:13:27.430000Z",
+        "cloud_percent": 98.712534,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2C_37QCG_20261224_0_L2A/preview.jpg"
       },
       "latest_clear": {
         "scene_id": "S2B_37QCG_20261219_0_L2A",
@@ -53,8 +53,8 @@
         "cloud_percent": 0.108539,
         "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2B_37QCG_20261219_0_L2A/preview.jpg"
       },
-      "status": "usable",
-      "next_pass_expected": "2026-12-24",
+      "status": "cloudy",
+      "next_pass_expected": "2026-12-29",
       "mapped_storage_tanks": "check failed"
     },
     {
@@ -78,19 +78,19 @@
     {
       "name": "Strait of Hormuz",
       "latest": {
-        "scene_id": "S2C_40RCP_20261223_0_L2A",
-        "date": "2026-12-23T07:02:27.643000Z",
-        "cloud_percent": 0.023052,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2C_40RCP_20261223_0_L2A/preview.jpg"
+        "scene_id": "S2A_40RCP_20261225_0_L2A",
+        "date": "2026-12-25T07:02:25.153000Z",
+        "cloud_percent": 0.354113,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2A_40RCP_20261225_0_L2A/preview.jpg"
       },
       "latest_clear": {
-        "scene_id": "S2C_40RCP_20261223_0_L2A",
-        "date": "2026-12-23T07:02:27.643000Z",
-        "cloud_percent": 0.023052,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2C_40RCP_20261223_0_L2A/preview.jpg"
+        "scene_id": "S2A_40RCP_20261225_0_L2A",
+        "date": "2026-12-25T07:02:25.153000Z",
+        "cloud_percent": 0.354113,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2A_40RCP_20261225_0_L2A/preview.jpg"
       },
       "status": "usable",
-      "next_pass_expected": "2026-12-28",
+      "next_pass_expected": "2026-12-30",
       "mapped_storage_tanks": "check failed"
     }
   ]
