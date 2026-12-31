@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:02:13+00:00",
+  "generated_at": "2026-12-31T11:57:23+00:00",
   "source": "Sentinel-2 L2A via Element84 Earth Search (free, public)",
   "note": "Cloud percent is for the whole satellite tile. Scene finder only; no tank fill estimate.",
   "sites": [
@@ -24,10 +24,10 @@
     {
       "name": "Ras Tanura (Saudi)",
       "latest": {
-        "scene_id": "S2B_39RVK_20261227_0_L2A",
-        "date": "2026-12-27T07:32:16.956000Z",
-        "cloud_percent": 48.819646,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2026/12/S2B_39RVK_20261227_0_L2A/preview.jpg"
+        "scene_id": "S2C_39RVK_20261229_0_L2A",
+        "date": "2026-12-29T07:22:21.678000Z",
+        "cloud_percent": 33.696553,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2026/12/S2C_39RVK_20261229_0_L2A/preview.jpg"
       },
       "latest_clear": {
         "scene_id": "S2A_39RVK_20261224_1_L2A",
@@ -36,34 +36,34 @@
         "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2026/12/S2A_39RVK_20261224_1_L2A/preview.jpg"
       },
       "status": "cloudy",
-      "next_pass_expected": "2027-01-01",
+      "next_pass_expected": "2027-01-03",
       "mapped_storage_tanks": "check failed"
     },
     {
       "name": "Yanbu (Saudi, Red Sea)",
       "latest": {
-        "scene_id": "S2C_37QCG_20261224_0_L2A",
-        "date": "2026-12-24T08:13:27.430000Z",
-        "cloud_percent": 98.712534,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2C_37QCG_20261224_0_L2A/preview.jpg"
+        "scene_id": "S2B_37QCG_20261229_0_L2A",
+        "date": "2026-12-29T08:13:24.981000Z",
+        "cloud_percent": 19.618708,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2B_37QCG_20261229_0_L2A/preview.jpg"
       },
       "latest_clear": {
-        "scene_id": "S2B_37QCG_20261219_0_L2A",
-        "date": "2026-12-19T08:13:27.275000Z",
-        "cloud_percent": 0.108539,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2B_37QCG_20261219_0_L2A/preview.jpg"
+        "scene_id": "S2B_37QCG_20261229_0_L2A",
+        "date": "2026-12-29T08:13:24.981000Z",
+        "cloud_percent": 19.618708,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/37/Q/CG/2026/12/S2B_37QCG_20261229_0_L2A/preview.jpg"
       },
-      "status": "cloudy",
-      "next_pass_expected": "2026-12-29",
+      "status": "usable",
+      "next_pass_expected": "2027-01-03",
       "mapped_storage_tanks": "check failed"
     },
     {
       "name": "Kharg Island (Iran)",
       "latest": {
-        "scene_id": "S2B_39RVN_20261227_0_L2A",
-        "date": "2026-12-27T07:31:34.380000Z",
-        "cloud_percent": 42.413926,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VN/2026/12/S2B_39RVN_20261227_0_L2A/preview.jpg"
+        "scene_id": "S2C_39RVN_20261229_0_L2A",
+        "date": "2026-12-29T07:21:37.953000Z",
+        "cloud_percent": 85.823709,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VN/2026/12/S2C_39RVN_20261229_0_L2A/preview.jpg"
       },
       "latest_clear": {
         "scene_id": "S2A_39RVN_20261224_1_L2A",
@@ -72,16 +72,16 @@
         "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VN/2026/12/S2A_39RVN_20261224_1_L2A/preview.jpg"
       },
       "status": "cloudy",
-      "next_pass_expected": "2027-01-01",
+      "next_pass_expected": "2027-01-03",
       "mapped_storage_tanks": "check failed"
     },
     {
       "name": "Strait of Hormuz",
       "latest": {
-        "scene_id": "S2B_40RCP_20261228_0_L2A",
-        "date": "2026-12-28T07:02:28.849000Z",
-        "cloud_percent": 9.644935,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2B_40RCP_20261228_0_L2A/preview.jpg"
+        "scene_id": "S2C_40RDP_20261230_0_L2A",
+        "date": "2026-12-30T06:52:32.448000Z",
+        "cloud_percent": 99.960023,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/DP/2026/12/S2C_40RDP_20261230_0_L2A/preview.jpg"
       },
       "latest_clear": {
         "scene_id": "S2B_40RCP_20261228_0_L2A",
@@ -89,8 +89,8 @@
         "cloud_percent": 9.644935,
         "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/40/R/CP/2026/12/S2B_40RCP_20261228_0_L2A/preview.jpg"
       },
-      "status": "usable",
-      "next_pass_expected": "2027-01-02",
+      "status": "cloudy",
+      "next_pass_expected": "2027-01-04",
       "mapped_storage_tanks": "check failed"
     }
   ]
