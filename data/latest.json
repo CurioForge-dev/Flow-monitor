@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:57:23+00:00",
+  "generated_at": "2027-01-01T12:13:21+00:00",
   "source": "Sentinel-2 L2A via Element84 Earth Search (free, public)",
   "note": "Cloud percent is for the whole satellite tile. Scene finder only; no tank fill estimate.",
   "sites": [
@@ -24,19 +24,19 @@
     {
       "name": "Ras Tanura (Saudi)",
       "latest": {
-        "scene_id": "S2C_39RVK_20261229_0_L2A",
-        "date": "2026-12-29T07:22:21.678000Z",
-        "cloud_percent": 33.696553,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2026/12/S2C_39RVK_20261229_0_L2A/preview.jpg"
+        "scene_id": "S2C_39RVK_20270101_1_L2A",
+        "date": "2027-01-01T07:32:15.643000Z",
+        "cloud_percent": 0.664971,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2027/1/S2C_39RVK_20270101_1_L2A/preview.jpg"
       },
       "latest_clear": {
-        "scene_id": "S2A_39RVK_20261224_1_L2A",
-        "date": "2026-12-24T07:32:13.477000Z",
-        "cloud_percent": 2.330715,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2026/12/S2A_39RVK_20261224_1_L2A/preview.jpg"
+        "scene_id": "S2C_39RVK_20270101_1_L2A",
+        "date": "2027-01-01T07:32:15.643000Z",
+        "cloud_percent": 0.664971,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VK/2027/1/S2C_39RVK_20270101_1_L2A/preview.jpg"
       },
-      "status": "cloudy",
-      "next_pass_expected": "2027-01-03",
+      "status": "usable",
+      "next_pass_expected": "2027-01-06",
       "mapped_storage_tanks": "check failed"
     },
     {
@@ -60,19 +60,19 @@
     {
       "name": "Kharg Island (Iran)",
       "latest": {
-        "scene_id": "S2C_39RVN_20261229_0_L2A",
-        "date": "2026-12-29T07:21:37.953000Z",
-        "cloud_percent": 85.823709,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VN/2026/12/S2C_39RVN_20261229_0_L2A/preview.jpg"
+        "scene_id": "S2C_39RVN_20270101_0_L2A",
+        "date": "2027-01-01T07:31:33.728000Z",
+        "cloud_percent": 29.839361,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VN/2027/1/S2C_39RVN_20270101_0_L2A/preview.jpg"
       },
       "latest_clear": {
-        "scene_id": "S2A_39RVN_20261224_1_L2A",
-        "date": "2026-12-24T07:31:30.856000Z",
-        "cloud_percent": 0.22867,
-        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VN/2026/12/S2A_39RVN_20261224_1_L2A/preview.jpg"
+        "scene_id": "S2C_39RVN_20270101_0_L2A",
+        "date": "2027-01-01T07:31:33.728000Z",
+        "cloud_percent": 29.839361,
+        "preview_image": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/39/R/VN/2027/1/S2C_39RVN_20270101_0_L2A/preview.jpg"
       },
-      "status": "cloudy",
-      "next_pass_expected": "2027-01-03",
+      "status": "usable",
+      "next_pass_expected": "2027-01-06",
       "mapped_storage_tanks": "check failed"
     },
     {
